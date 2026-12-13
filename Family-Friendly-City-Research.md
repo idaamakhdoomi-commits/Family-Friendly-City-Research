@@ -108,6 +108,6 @@ Housing affordability is measured as the share of households whose housing expen
 
 The report recommends regionally sensitive social transfers, particularly for vulnerable lower and middle income groups; affordable neighbourhood childcare and education services linked to employment and public transport; supported rental housing and targeted assistance for families with children; flexible working hours, remote work and family leave; and regular monitoring of family-friendliness indicators through integrated municipal and statistical data. The findings identify three interconnected challenges: the adequacy of social protection, the burden of essential household expenditure, and barriers to maternal employment and equitable access to opportunities. Its central conclusion is that the availability of urban opportunities alone is insufficient: families must also be able to afford and access those opportunities.
 
-## Data and scope
+## Data Availability
 
-This repository presents the calculated economic indicators and findings of the collaborative research. The seven figures have been redrawn with English labels using the numerical series reported in the original research. Tables are translated from the report. No new empirical estimates or household-level microdata are included. The reported estimates have not been independently recalculated for this repository.
+Only aggregate statistical results and visualisations are presented. Household-level microdata are not included.
