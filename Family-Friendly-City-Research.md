@@ -1,6 +1,6 @@
 # Measurement of Economic Indicators for a Family-Friendly City
 
-**Research team:** Dr Maliheh Haddad-Moghadam, Ida Makhdoomi and Amirhossein Mirbagheri  
+**Research team:** Dr Maliheh Hadadmoghadam, Ida Makhdoomi and Amirhossein Mirbagheri  
 **GitHub documentation:** Ida Makhdoomi
 
 ## Research overview
